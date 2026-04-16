@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tailwind Extension Saya",
+  "version": "1.0",
+  "description": "Mencoba Tailwind CSS di Chrome Extension",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
