@@ -41,3 +41,5 @@ Conclusion
 I hope you found this article useful!
 
 I love Tailwind CSS, so being able to style Chrome Extensions with it is awesome, and this method makes it trivial to get up & running.
+
+source: https://harrisonbroadbent.com/blog/tailwind-in-chrome-extension/
